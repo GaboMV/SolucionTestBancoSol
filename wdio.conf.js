@@ -61,12 +61,12 @@ exports.config = {
     },
 
     // Hooks
-    afterSession: async function (config, capabilities, specs) {
+    onComplete: function (exitCode, config, capabilities, results) {
         try {
-            // Elimina la app usando el package name después de cada escenario o al final
             const { execSync } = require('child_process');
-            execSync('adb uninstall com.sourcey.materialloginexample');
-            console.log('App successfully uninstalled after test execution.');
+            const adbPath = path.join(process.env.ANDROID_HOME, 'platform-tools', 'adb');
+            execSync(`"${adbPath}" uninstall com.sourcey.materialloginexample`);
+            console.log('App successfully uninstalled after test suite completion.');
         } catch (error) {
             console.log('Could not uninstall app automatically. Ignore if already uninstalled.');
         }
