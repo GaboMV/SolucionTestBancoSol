@@ -20,7 +20,7 @@ exports.config = {
         platformName: 'Android',
         'appium:deviceName': 'Android Emulator',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': path.join(process.cwd(), '..', 'MaterialLoginExample.apk'),
+        'appium:app': path.join(process.cwd(), 'app', 'MaterialLoginExample.apk'),
         'appium:appWaitActivity': '*',
         'appium:autoGrantPermissions': true,
         'appium:autoAcceptAlerts': true,

@@ -7,7 +7,7 @@ Built with **WebdriverIO**, **Appium**, and **Cucumber**. Follows the **Page Obj
 - Node.js (v16+)
 - Appium 2.0+ & UiAutomator2 driver
 - Android Emulator or physical device (USB Debugging enabled)
-- `MaterialLoginExample.apk` located in `../MaterialLoginExample.apk`
+- `MaterialLoginExample.apk` located in the `app/` directory (included in repo).
 
 ## Setup
 
